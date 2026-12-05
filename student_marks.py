@@ -6,8 +6,12 @@ addition = sub1 + sub2 + sub3
 average = addition/3
 print(average)
 
-if  sub1 >= 40 and sub2 >= 40 and sub3 >= 40 :
-    print("PASS")
+if sub1 >= 40 and sub2 >= 40 and sub3 >= 40 :
+
+    if sub1 >= 100 and sub2 >= 100 and sub3 >= 100 :
+        print("ERROR")
+    else :
+        print ("PASS")
 else :
     print ("FAIL")
 
