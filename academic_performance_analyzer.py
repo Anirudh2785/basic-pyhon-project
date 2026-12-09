@@ -7,13 +7,14 @@ sub5 = float(input("enter 5th subject marks : "))
 add = sub1 + sub2 + sub3 + sub4 + sub5 
 percentage = (add / 500)*100 
 
-if percentage > 0 or percentage < 100 :
+if percentage < 0 and percentage > 100 :
+    print()
     print("PERCENTAGE : ",percentage,"%" )
     print()
     if sub1 < 0 or sub1 > 100 :
         print ("Error")
         print()
-    elif sub1 <= 39:
+    elif sub1 <= 40:
         print ("enter 1st subject marke : ",sub1)
         print ("enter 1st subject grade : FAIL")
         print()
@@ -45,7 +46,7 @@ if percentage > 0 or percentage < 100 :
     if sub2 < 0 or sub2 > 100 :
         print ("Error")
         print()
-    elif sub2 <= 39:
+    elif sub2 <= 40:
         print ("enter 2nd subject marke : ",sub2)
         print ("enter 2nd subject grade : FAIL")
         print()
@@ -77,7 +78,7 @@ if percentage > 0 or percentage < 100 :
     if sub3 < 0 or sub3 > 100 :
         print ("Error")
         print()
-    elif sub3 <= 39:
+    elif sub3 <= 40:
         print ("enter 3rd subject marke : ",sub3)
         print ("enter 3rd subject grade : FAIL")
         print()
@@ -109,7 +110,7 @@ if percentage > 0 or percentage < 100 :
     if sub4 < 0 or sub4 > 100 :
         print ("Error")
         print()
-    elif sub4 <= 39:
+    elif sub4 <= 40:
         print ("enter 4th subject marke : ",sub4)
         print ("enter 4th subject grade : FAIL")
         print()
@@ -141,7 +142,7 @@ if percentage > 0 or percentage < 100 :
     if sub5 < 0 or sub5 > 100 :
         print ("Error")
         print()
-    elif sub5 <= 39:
+    elif sub5 <= 40:
         print ("enter 5th subject marke : ",sub5)
         print ("enter 5th subject grade : FAIL")
         print()
@@ -170,4 +171,6 @@ if percentage > 0 or percentage < 100 :
         print("enter 5th subject grade : A+")
         print()
 else :
-    print("ERROR")
+    print()
+    print("<-----------ERROR----------->")
+    print()
