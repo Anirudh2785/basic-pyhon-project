@@ -7,14 +7,18 @@ sub5 = float(input("enter 5th subject marks : "))
 add = sub1 + sub2 + sub3 + sub4 + sub5 
 percentage = (add / 500)*100 
 
-if percentage < 0 and percentage > 100 :
+if sub1 < 0 or sub1 > 100 or sub2 < 0 or sub2 > 100 or sub3 < 0 or sub3 > 100 or sub4 < 0 or sub4 > 100 or sub5 < 0 or sub5 > 100:
     print()
+    print("<-----------ERROR----------->")
+    print("Give input in range 0 to 100")
+    print()
+else :
+    print()
+    print("Total marks : ",add)
     print("PERCENTAGE : ",percentage,"%" )
     print()
-    if sub1 < 0 or sub1 > 100 :
-        print ("Error")
-        print()
-    elif sub1 <= 40:
+
+    if sub1 < 40:
         print ("enter 1st subject marke : ",sub1)
         print ("enter 1st subject grade : FAIL")
         print()
@@ -43,10 +47,7 @@ if percentage < 0 and percentage > 100 :
         print("enter 1st subject grade : A+")
         print()
 
-    if sub2 < 0 or sub2 > 100 :
-        print ("Error")
-        print()
-    elif sub2 <= 40:
+    if sub2 < 40:
         print ("enter 2nd subject marke : ",sub2)
         print ("enter 2nd subject grade : FAIL")
         print()
@@ -75,10 +76,7 @@ if percentage < 0 and percentage > 100 :
         print("enter 2nd subject grade : A+")
         print()
 
-    if sub3 < 0 or sub3 > 100 :
-        print ("Error")
-        print()
-    elif sub3 <= 40:
+    if sub3 < 40:
         print ("enter 3rd subject marke : ",sub3)
         print ("enter 3rd subject grade : FAIL")
         print()
@@ -107,10 +105,7 @@ if percentage < 0 and percentage > 100 :
         print("enter 3rd subject grade : A+")
         print()
 
-    if sub4 < 0 or sub4 > 100 :
-        print ("Error")
-        print()
-    elif sub4 <= 40:
+    if sub4 < 40:
         print ("enter 4th subject marke : ",sub4)
         print ("enter 4th subject grade : FAIL")
         print()
@@ -139,10 +134,7 @@ if percentage < 0 and percentage > 100 :
         print("enter 4th subject grade : A+")
         print()
 
-    if sub5 < 0 or sub5 > 100 :
-        print ("Error")
-        print()
-    elif sub5 <= 40:
+    if sub5 < 40:
         print ("enter 5th subject marke : ",sub5)
         print ("enter 5th subject grade : FAIL")
         print()
@@ -170,7 +162,3 @@ if percentage < 0 and percentage > 100 :
         print ("enter 5th subject marke : ",sub5)
         print("enter 5th subject grade : A+")
         print()
-else :
-    print()
-    print("<-----------ERROR----------->")
-    print()
